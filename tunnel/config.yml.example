@@ -1,0 +1,16 @@
+# Example locally-managed Cloudflare Tunnel config for llm.ulfatun.com.
+# Use this only if you have a tunnel credentials JSON + cert.pem (from
+# `cloudflared tunnel login` / `cloudflared tunnel create`). Token mode
+# (Zero Trust dashboard-managed tunnel, /opt/deepseek/tunnel/token) does not
+# need this file: its public hostname route is set in the dashboard.
+tunnel: <TUNNEL-UUID>
+credentials-file: /opt/deepseek/tunnel/<TUNNEL-UUID>.json
+
+ingress:
+  - hostname: llm.ulfatun.com
+    service: http://127.0.0.1:8000
+    originRequest:
+      connectTimeout: 30s
+      keepAliveConnections: 100
+      keepAliveTimeout: 90s
+  - service: http_status:404

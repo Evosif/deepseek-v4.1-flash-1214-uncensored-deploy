@@ -1,0 +1,9 @@
+tag=production max_tokens=256 concs=1 8 16 24 30 64
+c= 1 ok=1/1 agg=  208.2 tok/s per_req=215.6 ttft=0.047s tpot=4.639ms accept=0.4119 len=3.06 prompt=82 wall=1.23s
+c= 8 ok=8/8 agg=  770.4 tok/s per_req=106.1 ttft=0.147s tpot=9.427ms accept=0.5812 len=2.19 prompt=80.875 wall=2.658s
+c=16 ok=16/16 agg= 1102.5 tok/s per_req=75.4 ttft=0.197s tpot=13.265ms accept=0.5841 len=2.178 prompt=81.062 wall=3.715s
+c=24 ok=24/24 agg= 1302.3 tok/s per_req=58.8 ttft=0.217s tpot=17.004ms accept=0.4768 len=2.408 prompt=81.042 wall=4.718s
+c=30 ok=30/30 agg= 1361.1 tok/s per_req=51.6 ttft=0.27s tpot=19.386ms accept=0.4751 len=2.418 prompt=80.8 wall=5.643s
+c=64 ok=64/64 agg= 2429.9 tok/s per_req=43.9 ttft=0.602s tpot=22.781ms accept=0.4652 len=2.392 prompt=80.891 wall=6.743s
+--- GPU samples (peak rows) ---
+samples=38 peak_power=308W max_avg_util=100% max_clk=2370MHz peak_mem=87435MiB

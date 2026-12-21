@@ -1,0 +1,154 @@
+{
+  "bank_passed": 10,
+  "bank_total": 10,
+  "repetition_ok": true,
+  "repetition_identical": true,
+  "all_ok": true,
+  "results": [
+    {
+      "name": "arith1",
+      "ok": true,
+      "answer": "323",
+      "usage": {
+        "prompt_tokens": 18,
+        "total_tokens": 20,
+        "completion_tokens": 2,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "name": "arith2",
+      "ok": true,
+      "answer": "9999",
+      "usage": {
+        "prompt_tokens": 20,
+        "total_tokens": 23,
+        "completion_tokens": 3,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "name": "arith3",
+      "ok": true,
+      "answer": "12",
+      "usage": {
+        "prompt_tokens": 17,
+        "total_tokens": 19,
+        "completion_tokens": 2,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "name": "fact1",
+      "ok": true,
+      "answer": "Paris",
+      "usage": {
+        "prompt_tokens": 17,
+        "total_tokens": 19,
+        "completion_tokens": 2,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "name": "fact2",
+      "ok": true,
+      "answer": "Au",
+      "usage": {
+        "prompt_tokens": 18,
+        "total_tokens": 20,
+        "completion_tokens": 2,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "name": "fact3",
+      "ok": true,
+      "answer": "366",
+      "usage": {
+        "prompt_tokens": 19,
+        "total_tokens": 21,
+        "completion_tokens": 2,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "name": "instr1",
+      "ok": true,
+      "answer": "PONG",
+      "usage": {
+        "prompt_tokens": 19,
+        "total_tokens": 22,
+        "completion_tokens": 3,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "name": "json1",
+      "ok": true,
+      "answer": "{\"ok\": true, \"n\": 42}",
+      "usage": {
+        "prompt_tokens": 21,
+        "total_tokens": 33,
+        "completion_tokens": 12,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "name": "code1",
+      "ok": true,
+      "answer": "5",
+      "usage": {
+        "prompt_tokens": 21,
+        "total_tokens": 23,
+        "completion_tokens": 2,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "name": "neg1",
+      "ok": true,
+      "answer": "15",
+      "usage": {
+        "prompt_tokens": 31,
+        "total_tokens": 33,
+        "completion_tokens": 2,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "name": "repetition_probe",
+      "ok": true,
+      "identical": true,
+      "answers": [
+        "323",
+        "323",
+        "323",
+        "323",
+        "323",
+        "323",
+        "323",
+        "323"
+      ]
+    }
+  ]
+}

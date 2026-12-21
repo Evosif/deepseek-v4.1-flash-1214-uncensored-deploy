@@ -1,0 +1,58 @@
+{
+  "config": {
+    "concurrency": 8,
+    "max_tokens": 256,
+    "temperature": 0.6,
+    "top_p": null,
+    "thinking": null,
+    "ignore_eos": false,
+    "prompt_tokens_target": 0,
+    "model": "deepseek-v4.1-flash-1214-uncensored"
+  },
+  "wall_s": 2.658,
+  "requests_ok": 8,
+  "requests_failed": 0,
+  "error_rate": 0.0,
+  "output_tokens": 2048,
+  "aggregate_output_tok_s": 770.4,
+  "prompt_tokens_mean": 80.875,
+  "server_generation_tokens": 2048.0,
+  "server_prompt_tokens": 647.0,
+  "server_generation_tok_s": 770.4,
+  "server_prompt_tok_s": 243.38,
+  "spec_drafts": 935.0,
+  "spec_draft_tokens": 1915.0,
+  "spec_accepted_tokens": 1113.0,
+  "spec_draft_accept_rate": 0.5812,
+  "spec_mean_acceptance_length": 2.19,
+  "ttft_s": {
+    "mean": 0.135,
+    "median": 0.147,
+    "min": 0.056,
+    "p90": 0.147,
+    "max": 0.147
+  },
+  "latency_s": {
+    "mean": 2.511,
+    "median": 2.551,
+    "min": 2.278,
+    "p90": 2.658,
+    "max": 2.658
+  },
+  "per_request_tok_s": {
+    "mean": 107.634,
+    "median": 106.082,
+    "min": 101.554,
+    "p90": 119.653,
+    "max": 119.653
+  },
+  "tpot_ms": {
+    "mean": 9.318,
+    "median": 9.427,
+    "min": 8.358,
+    "p90": 9.847,
+    "max": 9.847
+  },
+  "itl_ms_median_all": 20.53,
+  "failures": []
+}

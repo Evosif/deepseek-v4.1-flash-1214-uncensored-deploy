@@ -1,0 +1,44 @@
+[131072] sending prompt_tokens=131077 (build 2.7s)...
+{
+  "target_tokens": 131072,
+  "prompt_tokens": 131081,
+  "completion_tokens": 11,
+  "wall_s": 6.7,
+  "prefill_tok_s": 19578.5,
+  "answer": "ZEBRA-7391-QUARTZ",
+  "needle_found": true,
+  "ok": true
+}
+[262144] sending prompt_tokens=262117 (build 6.4s)...
+{
+  "target_tokens": 262144,
+  "prompt_tokens": 262121,
+  "completion_tokens": 11,
+  "wall_s": 10.67,
+  "prefill_tok_s": 24576.3,
+  "answer": "ZEBRA-7391-QUARTZ",
+  "needle_found": true,
+  "ok": true
+}
+[524288] sending prompt_tokens=524267 (build 15.5s)...
+{
+  "target_tokens": 524288,
+  "prompt_tokens": 524271,
+  "completion_tokens": 11,
+  "wall_s": 23.83,
+  "prefill_tok_s": 22001.7,
+  "answer": "ZEBRA-7391-QUARTZ",
+  "needle_found": true,
+  "ok": true
+}
+[1000000] sending prompt_tokens=999987 (build 38.1s)...
+{
+  "target_tokens": 1000000,
+  "prompt_tokens": 999991,
+  "completion_tokens": 11,
+  "wall_s": 52.62,
+  "prefill_tok_s": 19002.6,
+  "answer": "ZEBRA-7391-QUARTZ",
+  "needle_found": true,
+  "ok": true
+}

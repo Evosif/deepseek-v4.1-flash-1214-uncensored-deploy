@@ -1,0 +1,42 @@
+[
+  {
+    "target_tokens": 131072,
+    "prompt_tokens": 131081,
+    "completion_tokens": 11,
+    "wall_s": 6.7,
+    "prefill_tok_s": 19578.5,
+    "answer": "ZEBRA-7391-QUARTZ",
+    "needle_found": true,
+    "ok": true
+  },
+  {
+    "target_tokens": 262144,
+    "prompt_tokens": 262121,
+    "completion_tokens": 11,
+    "wall_s": 10.67,
+    "prefill_tok_s": 24576.3,
+    "answer": "ZEBRA-7391-QUARTZ",
+    "needle_found": true,
+    "ok": true
+  },
+  {
+    "target_tokens": 524288,
+    "prompt_tokens": 524271,
+    "completion_tokens": 11,
+    "wall_s": 23.83,
+    "prefill_tok_s": 22001.7,
+    "answer": "ZEBRA-7391-QUARTZ",
+    "needle_found": true,
+    "ok": true
+  },
+  {
+    "target_tokens": 1000000,
+    "prompt_tokens": 999991,
+    "completion_tokens": 11,
+    "wall_s": 52.62,
+    "prefill_tok_s": 19002.6,
+    "answer": "ZEBRA-7391-QUARTZ",
+    "needle_found": true,
+    "ok": true
+  }
+]

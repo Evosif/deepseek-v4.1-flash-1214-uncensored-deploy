@@ -1,0 +1,20 @@
+tag=production outdir=/opt/deepseek/results/production xid_before=0
+== wave wave1_nothink_2k_prompt ==
+wave1_nothink_2k_prompt ok=30/30 err=0.0 agg=1195.32 tok/s per_req=47.419 ttft=2.15s tpot=21.092ms accept=0.4846 len=2.438 wall=25.7s
+== wave wave2_think_20 ==
+wave2_think_20 ok=20/20 err=0.0 agg=1149.54 tok/s per_req=60.474 ttft=0.235s tpot=16.536ms accept=0.4496 len=2.303 wall=17.816s
+== wave wave3_nothink_4k_prompt ==
+wave3_nothink_4k_prompt ok=30/30 err=0.0 agg=878.82 tok/s per_req=41.57 ttft=3.764s tpot=24.062ms accept=0.4865 len=2.446 wall=17.478s
+== post-soak checks ==
+
+health_http=200
+log_error_lines=0
+xid_after=0 xid_new=0
+0, 87401 MiB, 64 %, 221.08 W
+1, 87467 MiB, 99 %, 225.34 W
+2, 87403 MiB, 35 %, 211.88 W
+3, 87467 MiB, 90 %, 239.63 W
+4, 87403 MiB, 86 %, 214.36 W
+5, 87469 MiB, 78 %, 221.13 W
+6, 87401 MiB, 60 %, 209.75 W
+7, 87471 MiB, 99 %, 200.43 W
